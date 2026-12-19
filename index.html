@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tidewater Windows – Hamptons Estate</title>
+<title>Tidewater Windows | Window Cleaning Northern Beaches</title>
 <meta name="description" content="Streak-free window cleaning for homes on Sydney's Northern Beaches. Instant quote and online booking.">
+<meta name="theme-color" content="#16294d">
+<meta property="og:type" content="website"><meta property="og:title" content="Tidewater Windows | Window Cleaning Northern Beaches"><meta property="og:description" content="Streak-free window cleaning from Manly to Palm Beach. Get an instant quote and book online."><meta property="og:url" content="https://craigstarling-eng.github.io/tidewater-windows/"><meta property="og:locale" content="en_AU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316294d'/%3E%3Cpath d='M14 16h36v32H14z' fill='none' stroke='%23b49662' stroke-width='4'/%3E%3Cpath d='M32 16v32M14 32h36' stroke='%23b49662' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}svg{max-width:100%}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}svg{max-width:100%}
 input,select{width:100%;font:inherit;font-size:16px}.err{color:#c0392b;min-height:1.3em;font-size:.9rem;margin-top:8px}
 summary{cursor:pointer;font-weight:700}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
@@ -40,61 +43,87 @@ input,select{padding:12px;border:1px solid var(--bd);border-radius:0;background:
 .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:12px;border-top:1px solid var(--bd)}.tot b{font:500 2.2rem var(--serif)}#go{width:100%;margin-top:14px}
 details{border-top:1px solid var(--bd);padding:16px 0;max-width:720px;margin:0 auto}details p{color:var(--mu);margin:10px 0 0}
 footer{background:var(--navy);color:#c3cfe3;text-align:center;padding:0 0 40px;font-size:.92rem}footer .t{height:18px;background:repeating-linear-gradient(90deg,var(--navy) 0 3px,#fff 3px 11px);margin-bottom:34px}footer b{font:500 1.5rem var(--serif);color:#fff}
-@media(max-width:900px){.hd{padding:16px 20px}.hd a.l{display:none}.hero{grid-template-columns:1fr;min-height:0}.tx{padding:44px 24px;order:-1}.tk{padding:36px 18px}.sch .r{grid-template-columns:1fr;gap:6px}.fs{grid-template-columns:1fr 1fr}section{padding:56px 0}}
-@media(max-width:520px){.fs,.g2,.two{grid-template-columns:1fr}}
+.hd{position:sticky;top:0;z-index:20;background:var(--bg)}.hd .nb{display:none;padding:9px 18px;font-size:.85rem}
+.hbtns{display:flex;gap:12px;flex-wrap:wrap}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.stp{display:flex}.stp input{text-align:center;-moz-appearance:textfield;min-width:0}.stp input::-webkit-inner-spin-button,.stp input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.stp button{flex:none;width:44px;border:1px solid var(--bd);background:var(--soft);color:var(--ink);font:500 1.3rem/1 var(--sans);cursor:pointer;padding:0}.stp button:first-child{border-right:0}.stp button:last-child{border-left:0}.stp button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.res small{display:block;margin-top:4px;font-size:.82rem}
+.sum{background:var(--soft);border:1px solid var(--bd);padding:12px 14px;font-size:.92rem;color:var(--mu);display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:6px}.sum a{color:var(--ink);white-space:nowrap}
+.hint{font-size:.8rem;color:var(--mu);margin-top:4px}
+.mb{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--gold);box-shadow:0 -4px 14px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}.mb.on{transform:none}.mb span{font-size:.82rem;color:var(--mu);line-height:1.2}.mb b{display:block;font:500 1.6rem/1 var(--serif);color:var(--ink)}.mb .btn{padding:12px 22px}
+footer nav{margin:14px 0 6px}footer nav a{color:#c3cfe3;margin:0 10px;text-decoration:none}footer nav a:hover{color:#fff}footer small{display:block;margin-top:10px;opacity:.8}
+@media(prefers-reduced-motion:reduce){.mb{transition:none}}
+@media(max-width:900px){.hd{padding:12px 20px}.hd a.l{display:none}.hd .nb{display:inline-block}.mb{display:flex}body{padding-bottom:76px}.hero{grid-template-columns:1fr;min-height:0}.tx{padding:44px 24px;order:-1}.tk{padding:36px 18px}.sch .r{grid-template-columns:1fr;gap:6px}.fs{grid-template-columns:1fr 1fr}section{padding:56px 0}}
+@media(max-width:520px){.fs,.two{grid-template-columns:1fr}.g2{gap:8px}h1{font-size:2.7rem}.qc{padding:22px 16px}.fr{padding:26px 18px}.hbtns .btn{flex:1 1 140px}.logo{font-size:.85rem;letter-spacing:.2em}}
+@media(max-width:360px){.g2{grid-template-columns:1fr}}
 
 </style>
 </head>
 <body>
-<div class="hd"><a class="logo" href="#top">Tidewater Windows</a><div><a class="l" href="#services">Services</a><a class="l" href="#pricing">Pricing</a><a class="l" href="#book">Book</a></div></div>
-<header class="hero" id="top"><div class="tk"><div class="qc"><h3>Your instant quote</h3><div class="g2"><div class="f"><label for="nw">Windows</label><input type="number" id="nw" min="1" max="80" value="12" inputmode="numeric"></div>
-<div class="f"><label for="sl">Sliding doors</label><input type="number" id="sl" min="0" max="20" value="1" inputmode="numeric"></div>
+<div class="hd"><a class="logo" href="#top">Tidewater Windows</a><nav aria-label="Main"><a class="l" href="#quote">Quote</a><a class="l" href="#services">Services</a><a class="l" href="#pricing">Pricing</a><a class="l" href="#faq">Questions</a><a class="l" href="#book">Book</a><a class="btn nb" href="#book">Book</a></nav></div>
+<header class="hero" id="top"><div class="tk" id="quote"><div class="qc"><h3>Your instant quote</h3><div class="g2"><div class="f"><label for="nw">Windows</label><div class="stp"><button type="button" data-s="nw" data-d="-1" aria-label="One fewer window">&minus;</button><input type="number" id="nw" min="0" max="80" value="12" inputmode="numeric"><button type="button" data-s="nw" data-d="1" aria-label="One more window">+</button></div></div>
+<div class="f"><label for="sl">Sliding doors</label><div class="stp"><button type="button" data-s="sl" data-d="-1" aria-label="One fewer sliding door">&minus;</button><input type="number" id="sl" min="0" max="20" value="1" inputmode="numeric"><button type="button" data-s="sl" data-d="1" aria-label="One more sliding door">+</button></div></div>
 <div class="f"><label for="sv">Clean</label><select id="sv"><option value="ext">Outside only</option><option value="both" selected>Inside and out</option></select></div>
 <div class="f"><label for="st">Storeys</label><select id="st"><option value="1">Single storey</option><option value="2">Two storeys</option></select></div>
 </div><label class="ck"><input type="checkbox" id="tr">Tracks and sills (+$7 per window)</label>
-<label class="ck"><input type="checkbox" id="fs">Flyscreen wash (+$3 per window)</label><div class="res"><span>Total, including GST</span><b id="qt">$0</b><span>Deposit due: <span id="qd"></span></span></div><a class="btn" href="#book">Continue to booking</a></div></div>
-<div class="tx"><div class="gl"></div><h1>Where every view is perfectly clear.</h1><p>Streak-free window cleaning for homes across Sydney’s Northern Beaches. Honest per-window prices and a quote in seconds.</p><div><a class="btn" href="#book">Book a clean</a></div></div></header>
+<label class="ck"><input type="checkbox" id="fs">Flyscreen wash (+$3 per window)</label><div class="res" aria-live="polite"><span>Total, including GST</span><b id="qt">$0</b><span>Deposit due: <span id="qd"></span></span><small id="qs"></small></div><a class="btn" href="#book">Continue to booking</a></div></div>
+<div class="tx"><div class="gl"></div><h1>Where every view is perfectly clear.</h1><p>Streak-free window cleaning for homes across Sydney’s Northern Beaches. Honest per-window prices and a quote in seconds.</p><div class="hbtns"><a class="btn" href="#book">Book a clean</a><a class="btn ghost" href="#pricing">See prices</a></div></div></header>
 <section id="services"><div class="w"><h2>Our services</h2><div class="rl"></div><p class="sub">Hand-finished with squeegee and microfibre.</p><div class="sch"><div class="r"><h3>Outside windows</h3><p>Glass washed and squeegeed streak-free, frames wiped, salt and grime removed.</p></div><div class="r"><h3>Inside and out</h3><p>Interior glass cleaned and sills wiped, with floors and furniture protected.</p></div><div class="r"><h3>Tracks and sills</h3><p>Dust and debris vacuumed out, tracks scrubbed so sliding doors glide.</p></div><div class="r"><h3>Doors and screens</h3><p>Sliding and stacker doors, plus flyscreens removed, washed and refitted.</p></div></div></div></section>
 <section class="alt" id="pricing"><div class="w"><h2>Pricing</h2><div class="rl"></div><p class="sub">Priced per window, GST included.</p><div class="fr"><ul><li><span>Outside only</span><span>$10</span></li><li><span>Inside and out</span><span>$17</span></li><li><span>Tracks and sills</span><span>+$7</span></li><li><span>Flyscreen wash</span><span>+$3</span></li></ul><p>A sliding door counts as two windows. Minimum job $120. Two-storey homes add 25%. A typical 14-window home is about $140 outside only or $238 inside and out.</p></div></div></section>
-<section><div class="w"><h2>How it works</h2><div class="rl"></div><div style="height:28px"></div><div class="fs"><div><i>First</i><h3>Get your quote</h3><p>Enter your windows and doors. The price updates as you go.</p></div><div><i>Second</i><h3>Book and pay a deposit</h3><p>Choose a date and time. You’ll get a confirmation by email.</p></div><div><i>Third</i><h3>We clean</h3><p>We arrive on time and finish each window by hand.</p></div><div><i>Finally</i><h3>Balance billed automatically</h3><p>Once the job is complete, the balance is charged to your card.</p></div></div></div></section>
-<section class="alt" id="book"><div class="w"><h2>Book your clean</h2><div class="rl"></div><p class="sub">Your quote carries over. Add your details and we’ll confirm by email.</p><div class="box fr" id="form"><div class="two"><div class="f"><label for="dt">Preferred date</label><input type="date" id="dt"></div><div class="f"><label for="tm">Arrival window</label><select id="tm"><option>8:00 to 10:00</option><option selected>10:00 to 12:00</option><option>12:00 to 14:00</option></select></div></div>
+<section><div class="w"><h2>How it works</h2><div class="rl"></div><div style="height:28px"></div><div class="fs"><div><i>First</i><h3>Get your quote</h3><p>Enter your windows and doors. The price updates as you go.</p></div><div><i>Second</i><h3>Book and pay a deposit</h3><p>Choose a date and time. We’ll text you to confirm.</p></div><div><i>Third</i><h3>We clean</h3><p>We arrive on time and finish each window by hand.</p></div><div><i>Finally</i><h3>Balance billed automatically</h3><p>Once the job is complete, the balance is charged to your card.</p></div></div></div></section>
+<section class="alt" id="book"><div class="w"><h2>Book your clean</h2><div class="rl"></div><p class="sub">Your quote carries over. Add your details and we’ll text you to confirm.</p><div class="box fr" id="form"><div class="sum"><span id="bs"></span><a href="#quote">Change</a></div><div class="two"><div class="f"><label for="dt">Preferred date</label><input type="date" id="dt"><div class="hint">We’ll confirm the exact day by text.</div></div><div class="f"><label for="tm">Arrival window</label><select id="tm"><option>8:00 to 10:00</option><option selected>10:00 to 12:00</option><option>12:00 to 14:00</option></select></div></div>
 <div class="f"><label for="ad">Property address</label><input id="ad" autocomplete="street-address" placeholder="Street, suburb"></div>
-<div class="two"><div class="f"><label for="nm">Your name</label><input id="nm" autocomplete="name"></div><div class="f"><label for="ph">Mobile</label><input id="ph" type="tel" autocomplete="tel"></div></div>
+<div class="two"><div class="f"><label for="nm">Your name</label><input id="nm" autocomplete="name"></div><div class="f"><label for="ph">Mobile</label><input id="ph" type="tel" autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx"></div></div>
 <div class="f"><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div>
 <label class="ck terms"><input type="checkbox" id="ag">I accept the cancellation terms (free changes up to 24 hours before the job; inside 24 hours the deposit is kept) and authorise charging the remaining balance to my card after the job.</label>
 <div class="tot"><span>Total</span><b id="bt">$0</b></div>
 <button class="btn" id="go" type="button">Request booking</button><div class="err" id="err"></div></div><div class="box fr" id="done" hidden></div></div></section>
-<section><div class="w"><h2>Questions</h2><div class="rl"></div><div style="height:24px"></div><details><summary>How does billing work?</summary><p>You pay a deposit when you book. After the job is complete, the balance is charged to the same card.</p></details>
+<section id="faq"><div class="w"><h2>Questions</h2><div class="rl"></div><div style="height:24px"></div><details><summary>How does billing work?</summary><p>You pay a deposit when you book. After the job is complete, the balance is charged to the same card.</p></details>
 <details><summary>What if it rains?</summary><p>We’ll move your clean to the next suitable day at no charge.</p></details>
 <details><summary>Do I need to be home?</summary><p>Not for outside-only cleans, as long as we can reach the windows. For inside cleans, we need access to the home.</p></details>
 <details><summary>What if I need to cancel or move a booking?</summary><p>Changes are free up to 24 hours before the job. Inside 24 hours the deposit is kept.</p></details>
 <details><summary>Which areas do you cover?</summary><p>Sydney’s Northern Beaches, from Manly to Palm Beach.</p></details></div></section>
-<footer><div class="t"></div><b>Tidewater Windows</b><br>Window cleaning, Northern Beaches NSW. Prices include GST.</footer>
+<footer><div class="t"></div><b>Tidewater Windows</b><br>Window cleaning from Manly to Palm Beach, Northern Beaches NSW.<nav aria-label="Footer"><a href="#quote">Quote</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="#book">Book</a></nav><small>Prices include GST. &copy; <span id="yr"></span> Tidewater Windows</small></footer>
+<div class="mb" id="mb" aria-hidden="true"><div><span>Your quote</span><b id="mt">$0</b></div><a class="btn" href="#book" tabindex="-1">Book now</a></div>
 <script>
 // Owner setup: paste your Stripe Payment Link and your email. Replace the business name, prices and contact details with your own.
 var PAY_LINK="",OWNER_EMAIL="";
 var RATE={ext:10,both:17},TRACK=7,SCREEN=3,MIN=120,$=function(i){return document.getElementById(i)};
 var money=function(n){return "$"+(n%1?n.toFixed(2):n.toFixed(0))};
-var d=new Date();d.setDate(d.getDate()+1);$("dt").min=$("dt").value=d.toISOString().slice(0,10);
-function calc(){var n=Math.max(0,Math.floor(Number($("nw").value)||0)),dr=Math.max(0,Math.floor(Number($("sl").value)||0)),eff=n+2*dr,names=[];
+function ymd(x){return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
+var d=new Date();d.setDate(d.getDate()+1);$("dt").min=$("dt").value=ymd(d);$("yr").textContent=new Date().getFullYear();
+function nice(v){var p=v.split("-");if(p.length<3)return v;return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
+function clampIn(id){var el=$(id),mx=Number(el.max),v=Math.floor(Number(el.value));if(el.value==="")return 0;if(!isFinite(v)||v<0)v=0;if(v>mx)v=mx;if(String(v)!==el.value)el.value=v;return v}
+try{var sv=JSON.parse(localStorage.getItem("twq")||"null");if(sv){["nw","sl"].forEach(function(k){if(sv[k]!=null)$(k).value=sv[k]});["sv","st"].forEach(function(k){if(sv[k])$(k).value=sv[k]});$("tr").checked=!!sv.tr;$("fs").checked=!!sv.fs}}catch(x){}
+function calc(){var n=clampIn("nw"),dr=clampIn("sl"),eff=n+2*dr,names=[];
  var sub=eff*RATE[$("sv").value];
  if($("tr").checked){sub+=eff*TRACK;names.push("Tracks and sills")}
  if($("fs").checked){sub+=n*SCREEN;names.push("Flyscreen wash")}
  if($("st").value==="2"){sub*=1.25;names.push("Two storeys")}
  var t=eff>0?Math.max(MIN,Math.round(sub*100)/100):0;
- $("qt").textContent=$("bt").textContent=money(t);$("qd").textContent=money(Math.round(t*20)/100);
+ $("qt").textContent=$("bt").textContent=$("mt").textContent=money(t);$("qd").textContent=money(Math.round(t*20)/100);
+ var desc=n+" window"+(n==1?"":"s")+(dr?", "+dr+" sliding door"+(dr==1?"":"s"):"")+", "+($("sv").value==="both"?"inside and out":"outside only")+(names.length?" + "+names.join(", ").toLowerCase():"");
+ $("bs").textContent=eff>0?desc:"No windows in your quote yet";
+ $("qs").textContent=eff>0&&sub<MIN?"Minimum job price applies":"";
+ try{localStorage.setItem("twq",JSON.stringify({nw:$("nw").value,sl:$("sl").value,sv:$("sv").value,st:$("st").value,tr:$("tr").checked,fs:$("fs").checked}))}catch(x){}
  return{total:t,deposit:Math.round(t*20)/100,names:names,n:n,dr:dr}}
-document.querySelector(".qc").addEventListener("input",calc);calc();
+document.querySelector(".qc").addEventListener("input",calc);document.querySelector(".qc").addEventListener("change",calc);
+document.querySelectorAll(".stp button").forEach(function(b){b.addEventListener("click",function(){var el=$(b.dataset.s);el.value=Math.min(Number(el.max),Math.max(0,(Math.floor(Number(el.value))||0)+Number(b.dataset.d)));calc()})});
+calc();
+(function(){var mb=$("mb"),hero=document.querySelector(".hero"),bk=$("book"),pastHero=false,atBook=false;function upd(){mb.classList.toggle("on",pastHero&&!atBook)}
+ if("IntersectionObserver" in window){new IntersectionObserver(function(e){pastHero=!e[0].isIntersecting;upd()}).observe(hero);new IntersectionObserver(function(e){atBook=e[0].isIntersecting;upd()},{rootMargin:"0px 0px -30% 0px"}).observe(bk)}})();
 function esc(s){var e=document.createElement("div");e.textContent=String(s==null?"":s);return e.innerHTML}
 $("go").onclick=function(){var q=calc(),e=$("err");e.textContent="";
  if(q.total<=0){e.textContent="Enter at least one window or door in your quote above.";return}
  if(!$("nm").value.trim()||!$("ph").value.trim()||!$("ad").value.trim()||!$("dt").value||!/\S+@\S+\.\S+/.test($("em").value.trim())){e.textContent="Add the date, address, your name, mobile and a valid email.";return}
+ if(!/^(\+?61|0)4\d{8}$/.test($("ph").value.replace(/[\s()-]/g,""))){e.textContent="Enter an Australian mobile number, like 0412 345 678.";$("ph").focus();return}
+ if($("dt").value<$("dt").min){e.textContent="Pick a date from tomorrow onwards.";$("dt").focus();return}
  if(!$("ag").checked){e.textContent="Please tick the box to accept the terms.";return}
- var L=["Name: "+$("nm").value,"Mobile: "+$("ph").value,"Email: "+$("em").value,"Address: "+$("ad").value,"Date: "+$("dt").value+" "+$("tm").value,"Windows: "+q.n,"Sliding doors: "+q.dr,"Service: "+($("sv").value==="both"?"Inside and out":"Outside only"),"Extras: "+(q.names.join(", ")||"none"),"Total: "+money(q.total),"Deposit: "+money(q.deposit),"Terms and balance charge accepted: yes"];
+ var L=["Name: "+$("nm").value,"Mobile: "+$("ph").value,"Email: "+$("em").value,"Address: "+$("ad").value,"Date: "+nice($("dt").value)+", "+$("tm").value,"Windows: "+q.n,"Sliding doors: "+q.dr,"Service: "+($("sv").value==="both"?"Inside and out":"Outside only"),"Extras: "+(q.names.join(", ")||"none"),"Total: "+money(q.total),"Deposit: "+money(q.deposit),"Terms and balance charge accepted: yes"];
  var mail="mailto:"+OWNER_EMAIL+"?subject="+encodeURIComponent("Window clean booking "+$("dt").value+" - "+$("nm").value)+"&body="+encodeURIComponent(L.join("\n"));
  var o=$("done");o.hidden=false;$("form").hidden=true;
- o.innerHTML="<h3>One last step</h3><p>"+esc($("dt").value)+", "+esc($("tm").value)+", "+esc($("ad").value)+".<br>Total "+money(q.total)+", deposit "+money(q.deposit)+".</p><p>Send your request to confirm the booking"+(PAY_LINK?", then pay the deposit":"")+".</p><a class='btn' href='"+esc(mail)+"'>Send booking request</a>"+(PAY_LINK?" <a class='btn' style='margin-top:10px' target='_blank' rel='noopener' href='"+esc(PAY_LINK)+"'>Pay deposit "+money(q.deposit)+"</a>":"");
- o.scrollIntoView({behavior:"smooth"})};
+ o.innerHTML="<h3>One last step</h3><p>"+esc(nice($("dt").value))+", "+esc($("tm").value)+", "+esc($("ad").value)+".<br>Total "+money(q.total)+", deposit "+money(q.deposit)+".</p><p>Send your request to confirm the booking"+(PAY_LINK?", then pay the deposit":"")+".</p><a class='btn' href='"+esc(mail)+"'>Send booking request</a>"+(PAY_LINK?" <a class='btn' style='margin-top:10px' target='_blank' rel='noopener' href='"+esc(PAY_LINK)+"'>Pay deposit "+money(q.deposit)+"</a>":"");
+ o.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
 </script>
 </body>
 </html>
