@@ -13,7 +13,7 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}svg{max-width:100%}
 input,select{width:100%;font:inherit;font-size:16px}.err{color:#c0392b;min-height:1.3em;font-size:.9rem;margin-top:8px}
-summary{cursor:pointer;font-weight:700}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+summary{cursor:pointer;font:500 1.35rem/1.3 var(--serif);color:var(--ink)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 :root{--navy:#16294d;--bg:#fff;--card:#fff;--ink:#1a2740;--mu:#66738a;--gold:#b49662;--bd:#dfe4ec;--soft:#f5f7fa;--tk:#fff;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,-apple-system,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#0a1630;--bg:#0f1b30;--card:#12213b;--ink:#e8edf6;--mu:#a2b0c6;--gold:#cdb27c;--bd:#25395c;--soft:#13233f;--tk:#1b2d50}}
@@ -51,6 +51,7 @@ footer{background:var(--navy);color:#c3cfe3;text-align:center;padding:0 0 40px;f
 .sum{background:var(--soft);border:1px solid var(--bd);padding:12px 14px;font-size:.92rem;color:var(--mu);display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:6px}.sum a{color:var(--ink);white-space:nowrap}
 .hint{font-size:.8rem;color:var(--mu);margin-top:4px}
 .mb{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--gold);box-shadow:0 -4px 14px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}.mb.on{transform:none}.mb span{font-size:.82rem;color:var(--mu);line-height:1.2}.mb b{display:block;font:500 1.6rem/1 var(--serif);color:var(--ink)}.mb .btn{padding:12px 22px}
+#done{text-align:center;scroll-margin-top:90px}#done h3{margin-bottom:12px}#done .btn{display:block;width:100%;margin-top:10px}#done .lk{background:none;border:0;color:var(--mu);text-decoration:underline;font:inherit;font-size:.9rem;cursor:pointer;margin-top:14px}
 footer nav{margin:14px 0 6px}footer nav a{color:#c3cfe3;margin:0 10px;text-decoration:none}footer nav a:hover{color:#fff}footer small{display:block;margin-top:10px;opacity:.8}
 @media(prefers-reduced-motion:reduce){.mb{transition:none}}
 @media(max-width:900px){.hd{padding:12px 20px}.hd a.l{display:none}.hd .nb{display:inline-block}.mb{display:flex}body{padding-bottom:76px}.hero{grid-template-columns:1fr;min-height:0}.tx{padding:44px 24px;order:-1}.tk{padding:36px 18px}.sch .r{grid-template-columns:1fr;gap:6px}.fs{grid-template-columns:1fr 1fr}section{padding:56px 0}}
@@ -122,7 +123,8 @@ $("go").onclick=function(){var q=calc(),e=$("err");e.textContent="";
  var L=["Name: "+$("nm").value,"Mobile: "+$("ph").value,"Email: "+$("em").value,"Address: "+$("ad").value,"Date: "+nice($("dt").value)+", "+$("tm").value,"Windows: "+q.n,"Sliding doors: "+q.dr,"Service: "+($("sv").value==="both"?"Inside and out":"Outside only"),"Extras: "+(q.names.join(", ")||"none"),"Total: "+money(q.total),"Deposit: "+money(q.deposit),"Terms and balance charge accepted: yes"];
  var mail="mailto:"+OWNER_EMAIL+"?subject="+encodeURIComponent("Window clean booking "+$("dt").value+" - "+$("nm").value)+"&body="+encodeURIComponent(L.join("\n"));
  var o=$("done");o.hidden=false;$("form").hidden=true;
- o.innerHTML="<h3>One last step</h3><p>"+esc(nice($("dt").value))+", "+esc($("tm").value)+", "+esc($("ad").value)+".<br>Total "+money(q.total)+", deposit "+money(q.deposit)+".</p><p>Send your request to confirm the booking"+(PAY_LINK?", then pay the deposit":"")+".</p><a class='btn' href='"+esc(mail)+"'>Send booking request</a>"+(PAY_LINK?" <a class='btn' style='margin-top:10px' target='_blank' rel='noopener' href='"+esc(PAY_LINK)+"'>Pay deposit "+money(q.deposit)+"</a>":"");
+ o.innerHTML="<h3>One last step</h3><p>"+esc(nice($("dt").value))+", "+esc($("tm").value)+", "+esc($("ad").value)+".<br>Total "+money(q.total)+", deposit "+money(q.deposit)+".</p><p>Send your request to confirm the booking"+(PAY_LINK?", then pay the deposit":"")+".</p><a class='btn' href='"+esc(mail)+"'>Send booking request</a>"+(PAY_LINK?" <a class='btn' target='_blank' rel='noopener' href='"+esc(PAY_LINK)+"'>Pay deposit "+money(q.deposit)+"</a>":"")+"<button type='button' class='lk' id='bk'>Change my details</button>";
+ $("bk").onclick=function(){o.hidden=true;$("form").hidden=false;$("form").scrollIntoView({block:"start"})};
  o.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})};
 </script>
 </body>
